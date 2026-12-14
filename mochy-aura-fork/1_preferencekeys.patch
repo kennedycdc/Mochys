@@ -1,0 +1,22 @@
+diff --git a/app/src/main/kotlin/com/mochyy/mochymusic/constants/PreferenceKeys.kt b/app/src/main/kotlin/com/mochyy/mochymusic/constants/PreferenceKeys.kt
+index 20e1552..f32e3dd 100644
+--- a/app/src/main/kotlin/com/mochyy/mochymusic/constants/PreferenceKeys.kt
++++ b/app/src/main/kotlin/com/mochyy/mochymusic/constants/PreferenceKeys.kt
+@@ -760,6 +760,8 @@ enum class PlayerStyle(val displayName: String, val selectorName: String) {
+     BEDSIDE("Bedside clock", "Big clock"),
+     // the nightstand as two tiles side by side, the music on one and the lyrics or a clock on the other, each scrolled on its own
+     BEDSIDE_TILES("Bedside", "Bedside"),
++    // Aura: portada a pantalla completa con fondo mesh, letras estilo Apple y cristal líquido
++    AURA("Aura", "Aura"),
+     // a look module's own player, drawn from its layout; kept last so the others keep their places, and only offered while such a module is on
+     MODULE("Module", "Module");
+ 
+@@ -804,6 +806,8 @@ enum class PlayerStyle(val displayName: String, val selectorName: String) {
+             listOf(POSTER),
+             // the lyrics stage sits under the timeline
+             listOf(TIMELINE, LYRICS),
++            // Aura, la última columna para no mover el sitio de las demás
++            listOf(AURA),
+         )
+     }
+ }
