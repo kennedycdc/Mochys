@@ -51,7 +51,6 @@ jobs:
         env:
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
           LASTFM_SECRET: ${{ secrets.LASTFM_SECRET }}
-          # what makes these the official builds the module store answers; forks' runs never get it
           MODULE_STORE_KEY: ${{ secrets.MODULE_STORE_KEY }}
           LIBREFM_API_KEY: ${{ secrets.LIBREFM_API_KEY }}
           LIBREFM_SECRET: ${{ secrets.LIBREFM_SECRET }}
@@ -66,8 +65,8 @@ jobs:
         with:
           name: app-universal-foss-debug
           path: app/build/outputs/apk/universalFoss/debug/*.apk
-          # a debug apk is only for trying the build, after a week it's just eating actions storage
           retention-days: 7
+
   build_release:
     name: Build Arm64 FOSS Release
     runs-on: ubuntu-latest
